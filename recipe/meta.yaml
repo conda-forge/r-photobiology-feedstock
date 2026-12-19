@@ -1,4 +1,4 @@
-{% set version = "0.14.3" %}
+{% set version = "0.14.4" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/photobiology_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/photobiology/photobiology_{{ version }}.tar.gz
-  sha256: 8e05187cf43a3bd98213d04c9839b768f6f6d660d1238b7104d3a82533359387
+  sha256: 1f70ac2f8395b4e265652007adf12b2dedb9a3cdb4684d406b41a42103f6dd08
 
 build:
   number: 0
