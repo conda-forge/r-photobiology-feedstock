@@ -3,7 +3,7 @@
 
 package:
   name: r-photobiology
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1f70ac2f8395b4e265652007adf12b2dedb9a3cdb4684d406b41a42103f6dd08
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
